@@ -4,7 +4,7 @@
 
 I work in insurance innovation in Zurich, where I help turn emerging AI capabilities into concrete use cases, working products, and adoption programmes. My focus is not AI for its own sake, but whether it can improve a decision, workflow, or customer experience in a way that is useful, responsible, and operationally realistic.
 
-Alongside my professional work, I build private products to test ideas end to end—from problem framing and interaction design to data models, AI workflows, validation, and release acceptance.
+Alongside my professional work, I build and operate independent products to test ideas end to end—from problem framing and interaction design to data models, AI workflows, validation, release acceptance, and live deployment.
 
 ## What I do
 
@@ -38,7 +38,7 @@ Selected capabilities:
 
 ### Baby Name Bliss
 
-A private consumer app that helps couples discover baby names they both like through shared preference logic and more thoughtful exploration.
+A live consumer web app that helps couples discover baby names they both like through shared preference logic and more thoughtful exploration.
 
 The product addresses a coordination problem rather than simply providing another list of names. It explores compatibility, style, phonetics, linguistic context, and similarity between names to help two people move from a large option space toward a meaningful shortlist.
 
@@ -50,11 +50,13 @@ Selected capabilities:
 - AI-assisted recommendations and exploration
 - Mobile-first consumer experience
 
-**Status:** working product under private development and validation.
+**Status:** live web app under active development and validation.
+
+[Open Baby Name Bliss](https://baby-name-bliss.replit.app/)
 
 ### Our Wallet
 
-A private household-finance product for couples, designed around shared costs, unequal incomes, personal autonomy, and long-term planning.
+A live household-finance web app for couples, designed around shared costs, unequal incomes, personal autonomy, and long-term planning.
 
 Instead of treating a household as either one combined account or two isolated individuals, the product models how couples actually manage money: joint and personal categories, configurable contribution logic, recurring commitments, and forward-looking financial visibility.
 
@@ -66,7 +68,9 @@ Selected capabilities:
 - Planning and forecasting
 - Decision support for household finances
 
-**Status:** functional prototype under private development.
+**Status:** live web app under active development.
+
+[Open Our Wallet](https://our-wallet.app/)
 
 ## How I build
 
