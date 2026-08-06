@@ -1,76 +1,113 @@
 # Kilian Massiah
 
-Innovation Project Lead in insurance, building AI-powered products, automations, and consumer apps.
+**AI product and innovation lead working at the intersection of business strategy, regulated environments, and hands-on product prototyping.**
 
-My work focuses on turning concrete user problems into practical digital products. I am particularly interested in products where **AI, decision support, and better UX** can make complex or emotional tasks simpler, clearer, and more useful.
+I work in insurance innovation in Zurich, where I help turn emerging AI capabilities into concrete use cases, working products, and adoption programmes. My focus is not AI for its own sake, but whether it can improve a decision, workflow, or customer experience in a way that is useful, responsible, and operationally realistic.
 
-## Current projects
+Alongside my professional work, I build private products to test ideas end to end—from problem framing and interaction design to data models, AI workflows, validation, and release acceptance.
 
-### Our Wallet
-**Our Wallet** is a household finance app for couples that helps plan shared expenses, define fair contribution logic, and create better long-term financial visibility.
+## What I do
 
-It is built around a simple idea: most household finance tools are either too generic or too individual. Couples need a structure that reflects how real households actually work—shared costs, unequal incomes, personal autonomy, and future planning.
+- Identify and prioritise valuable AI and digital-product opportunities
+- Translate business problems into product concepts, workflows, and prototypes
+- Align users, business stakeholders, technology, governance, and delivery teams
+- Design and test AI-assisted experiences in complex or regulated domains
+- Use AI-assisted development to build functioning products and validate assumptions quickly
+- Structure pilots, acceptance criteria, iteration cycles, and paths from experiment to scale
 
-Core themes:
-- shared budgeting
-- partner contribution logic
-- expense transparency
-- planning and forecasting
-- practical financial decision support for couples
+## Selected projects
+
+### Investment Thesis Cockpit
+
+A private decision-support application for creating, reviewing, and maintaining structured investment theses.
+
+The product is designed to make investment reasoning more explicit and auditable. It combines guided thesis construction with AI-assisted structuring, review memos, assumption and evidence tracking, invalidation triggers, follow-up actions, thesis-health indicators, and versioned market snapshots.
+
+Selected capabilities:
+
+- Manual, guided, and voice-based thesis capture
+- AI-assisted structuring and critical review
+- Evidence-to-assumption traceability
+- Decision journal and invalidation triggers
+- Thesis-health and coverage diagnostics
+- Follow-up workbench for unresolved questions
+- Versioned market-data snapshots
+- PostgreSQL persistence, backup/import controls, and isolated acceptance testing
+
+**My role:** product strategy, workflow and interaction design, requirements, solution architecture, AI behaviour and guardrails, implementation steering, testing, and release acceptance using AI-assisted development.
 
 ### Baby Name Bliss
-**Baby Name Bliss** is a baby naming app designed to help couples discover names they both like through better matching, exploration, and AI-supported recommendations.
 
-The problem is not a lack of names. The problem is filtering the enormous option space in a way that reflects taste, compatibility, phonetics, and emotional fit between two people.
+A private consumer app that helps couples discover baby names they both like through shared preference logic and more thoughtful exploration.
 
-Core themes:
-- AI-assisted name discovery
-- similarity and style matching
-- couple-based preference logic
-- phonetic and linguistic exploration
-- a more thoughtful consumer experience than swipe-only name apps
+The product addresses a coordination problem rather than simply providing another list of names. It explores compatibility, style, phonetics, linguistic context, and similarity between names to help two people move from a large option space toward a meaningful shortlist.
 
-## What I work on
+Selected capabilities:
 
-I enjoy building products that sit between:
-- user needs and system logic
-- experimentation and practical usability
-- emerging AI capabilities and real-world constraints
+- Couple-based preference matching
+- Exact and potential match logic
+- Name discovery by style and similarity
+- AI-assisted recommendations and exploration
+- Mobile-first consumer experience
 
-My typical approach combines:
-- product strategy
-- rapid prototyping
-- workflow design
-- applied AI
-- structured iteration
+**Status:** working product under private development and validation.
+
+### Our Wallet
+
+A private household-finance product for couples, designed around shared costs, unequal incomes, personal autonomy, and long-term planning.
+
+Instead of treating a household as either one combined account or two isolated individuals, the product models how couples actually manage money: joint and personal categories, configurable contribution logic, recurring commitments, and forward-looking financial visibility.
+
+Selected capabilities:
+
+- Shared and personal budgeting structures
+- Proportional contribution logic
+- Expense transparency between partners
+- Planning and forecasting
+- Decision support for household finances
+
+**Status:** functional prototype under private development.
+
+## How I build
+
+I am not positioning myself as a conventional software engineer. My core strength is connecting product strategy, domain understanding, user needs, and technical possibilities—and taking that work far enough to produce and validate a functioning system.
+
+My typical process is:
+
+1. Define the user problem and decision to improve
+2. Establish success criteria, constraints, and failure modes
+3. Design the workflow, information model, and AI interaction
+4. Build a working prototype using AI-assisted development
+5. Test behaviour, data integrity, usability, and edge cases
+6. Iterate based on evidence rather than feature volume
 
 ## Focus areas
 
-- AI product prototyping
-- Consumer applications
-- Automation workflows
-- Applied GenAI
-- Product thinking in complex domains
+- Applied generative AI
+- AI product strategy and prototyping
+- Enterprise AI adoption
 - Innovation in regulated environments
+- Decision-support systems
+- Responsible AI behaviour and guardrails
+- Workflow automation
+- Consumer and personal-finance products
 
-## Featured projects
+## Technologies and tools
 
-### Our Wallet
-Household budgeting and financial planning for couples, with shared-expense logic and future planning.
+Technologies vary by project and are used primarily to build, integrate, and validate products:
 
-### Baby Name Bliss
-A couple-first baby naming app using AI-supported matching and smarter exploration.
-
-## Tech / tools
-
-- Python
 - TypeScript / JavaScript
-- Replit
+- React and mobile application frameworks
+- Node.js / Express
+- Python
+- PostgreSQL
+- OpenAPI and REST APIs
+- OpenAI and other foundation-model APIs
+- Replit and AI-assisted development tools
 - GitHub
 - n8n
-- OpenAI / Anthropic / Gemini
 - Supabase / Convex
 
 ## Contact
 
-- LinkedIn: [https://www.linkedin.com/in/kilianmassiah/]
+- [LinkedIn](https://www.linkedin.com/in/kilianmassiah/)
